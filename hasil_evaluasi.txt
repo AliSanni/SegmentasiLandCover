@@ -1,0 +1,9 @@
+Pixel Accuracy: 91.40%
+Mean IoU: 70.84%
+Mean Dice: 81.79%
+
+Background - IoU: 86.53%, Dice: 92.78%
+Building - IoU: 56.56%, Dice: 72.25%
+Woodland - IoU: 85.16%, Dice: 91.98%
+Water - IoU: 79.78%, Dice: 88.75%
+Road - IoU: 46.16%, Dice: 63.16%
